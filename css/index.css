@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+/*Barra de Navegacion*/
+.logo{
+    border: none;
+    background-color: #ffffff;
+}
+
+.name-logo {
+    align-items: center;
+    display: flex;
+}
+
+.logo .title-logo {
+    margin: 0%;
+    font-family: 'Oregano', sans-serif;
+    font-size: 22px;
+}
+
+.menu{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    margin: 0%;
+    padding: 0%;
+    justify-content: flex-end;
+}
+
+.menu li {
+    padding: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.icon-profile {
+    border: none;
+    background-color: #ffffff;
+}
+
+.icon-profile .icono-profile{
+    width: 24px;
+}
+
+
+/*Banner*/
+.banner {
+    height: 680px;
+    padding: 0%;
+}
+
+.descripcion-home {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white; 
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5); 
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+}
+
+.contenedor-main label,
+.contenedor-main input {
+    display: block;
+    margin: 10px 0;
+}
+
+.contenedor-main input {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button-buscar {
+    background-color: #ccc;
+    border-color: #ccc;
+    border-radius: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.button-buscar a {
+    text-decoration: none;
+    color: #000000;
+}
+
+/*Formulario de registro*/
+.image-foto {
+    width: 100%;
+    height: 100%;
+}
+
+.form-text .clave {
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: #000000;
+}
+
+.login {
+    display: grid;
+    text-align: center;
+}
+
+.text-font input {
+    color: gray;
+}
+
+.text-font .form-control {
+    margin-bottom: 10px;
+}
+
+.buttons-color{
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    border: #000000;
+    width: 55%;
+    border-radius: 5px;
+}
+
+.buttons-color a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.buttons-google {
+    background-color: white;
+    color: black;
+    border: 1px solid gray;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.buttons-google img {
+    margin-right: 10px;
+    width: 20px;
+}
+
+.buttons .text-deco{
+    margin: 0px;
+    padding: 10px;
+}
+
+.text-sing{
+    display: flex;
+}
+
+.text-sing p{
+    margin-right: 10px;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    margin-top: 0%;
+}
+
+.text-sing a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+.text-font {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+#closeButton {
+    border: none;
+    background-color: transparent; 
+    color: #D22712;
+    font-size: 1.5em; 
+    cursor: pointer;
+    float: right;
+}
+
+.hidden {
+    display: none;
+}
+
+.full-screen {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: auto; 
+    background-color: white;
+    z-index: 1000;
+    overflow: auto;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}

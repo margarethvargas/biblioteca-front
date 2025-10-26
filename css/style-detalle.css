@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+
+/*Barra de Navegacion*/
+.logo{
+    border: none;
+    background-color: #ffffff;
+}
+
+.name-logo {
+    align-items: center;
+    display: flex;
+}
+
+.logo .title-logo {
+    margin: 0%;
+    font-family: 'Oregano', sans-serif;
+    font-size: 22px;
+}
+
+.menu{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    margin: 0%;
+    padding: 0%;
+    justify-content: flex-end;
+}
+
+.menu li {
+    padding: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.icon-profile {
+    border: none;
+    background-color: #ffffff;
+}
+
+.icon-profile .icono-profile{
+    width: 24px;
+}
+
+
+/* Barra de búsqueda */
+#busqueda {
+    background-color: #e0e0e0;
+    padding: 25px 10px; 
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-group {
+    width: 15%;
+    margin-right: 10px;
+}
+
+.groupp {
+    width: 26%;
+    margin-right: 10px;
+}
+
+.input-group-text {
+    background-color: #ffffff;
+    border: none;
+}
+
+.input-group-text img {
+    margin: 0%;
+    display: flex;
+    justify-content: center;
+}
+
+.form-control {
+    border: none;
+}
+
+.btn-outline-secondary {
+    border-color: #e0e0e0;
+    color: #666666;
+    background-color: #ffffff;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.bi-search {
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.micro {
+    width: 8%;
+}
+
+.bi-mic {
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.btn-outline-secondary {
+    margin: 0%;
+}
+
+
+/* MAIN DETALLE */
+.contenido-prestamos {
+    padding: 50px;
+    background-color: #ffffff; 
+}
+
+.contenedor-descrip{
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+#n_resultados {
+    background-color: #fdaba1; 
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+#n_resultados p {
+    margin: 0;
+    font-weight: bold;
+    color: #333; 
+}
+
+.btn-reservar {
+    background-color: #fb6855;
+    width: 150px; 
+    color: #ffffff;
+    border: none; 
+    border-radius: 5px; 
+    padding: 10px; 
+    cursor: pointer;
+}
+
+.btn-reservar a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.btn-reservar:hover {
+    background-color: #f55340; 
+}
+
+.contenedor-descrip h3, 
+.contenedor-descrip p {
+    text-align: left;
+}

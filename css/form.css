@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&display=swap');
+
+
+.one-form .tittle-logo{
+    font-family: 'Oregano', sans-serif;
+    font-size: 22px;
+}
+
+.row .one-form {
+    margin-top: 20%;
+    background-color: #F8F8F8;
+}
+
+.button-siguiente{
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.button-siguiente .button-color{
+    background-color: #000000;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.button-siguiente .button-color a{
+    list-style-type: none;
+    text-decoration: none;
+    color: #ffffff;
+}

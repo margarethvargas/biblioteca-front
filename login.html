@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Municipal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="css/index.css">
+</head>
+<body>
+    <div id="homeContent" class="container">
+        <div class="row">
+            <div class="col-6 name-logo">
+                <button class="logo">
+                    <p class="title-logo">Biblioteca Widen</p>
+                </button>
+            </div>
+            <div class="col-6">
+                <ul class="menu">
+                    <li>
+                        <a href="index.html">Inicio</a>
+                    </li>
+                    <li id="lectorMenu" style="display: none;">
+                        <a href="busqueda.html">Busqueda</a>
+                    </li>
+                    <li id="lectorMenuReservas" style="display: none;">
+                        <a href="reservas.html">Mis Reservas</a>
+                    </li>
+                    <li id="adminMenuDashboard" style="display: none;">
+                        <a href="admin-dashboard.html">Dashboard</a>
+                    </li>
+                    <li id="adminMenuLibros" style="display: none;">
+                        <a href="admin-libros.html">Libros</a>
+                    </li>
+                    <li id="adminMenuReservas" style="display: none;">
+                        <a href="admin-reservas.html">Reservas</a>
+                    </li>
+                    <li id="adminMenuUsuarios" style="display: none;">
+                        <a href="admin-usuarios.html">Usuarios</a>
+                    </li>
+                    <li id="adminMenuSanciones" style="display: none;">
+                        <a href="admin-sanciones.html">Sanciones</a>
+                    </li>
+                    <button class="icon-profile" id="profileButton">
+                        <img class="icono-profile" src="images/profile_icon.svg" alt="">
+                    </button>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="loginForm" class="container py-5">
+        <div class="row">
+            <div class="col-6">
+                <img class="image-foto" src="images/image-foto.jpeg" alt="">
+            </div>
+            <div class="col-6 login">
+                <div class="logo">
+                    <p class="title-logo py-2">Biblio Muni Chaclacayo</p>
+                    <div class="text-font">
+                        <div class="col-auto">
+                            <input type="email" class="form-control" id="inputUser" placeholder="Correo electrónico o Usuario" style="width: 100%;">
+                        </div>
+                        <div class="col-auto">
+                            <input type="password" id="inputPassword" class="form-control" aria-describedby="passwordHelpInline" placeholder="Contraseña" style="width: 100%;">
+                        </div>
+                        <div class="col-auto">
+                            <span id="passwordHelpInline" class="form-text">
+                                <a class="clave py-3" href="#">¿Olvidaste tu contraseña?</a>
+                            </span>
+                        </div>
+                        <div class="d-flex flex-column align-items-center buttons">
+                            <button class="buttons-color"id="btnLogin">
+                                Iniciar sesion
+                            </button>
+                            <!-- <p class="text-deco">o</p>
+                            <button class="buttons-google">
+                                <img src="images/icons--google.svg" alt="">
+                                Iniciar sesión con Google
+                            </button> -->
+                            <div class="text-sing py-2">
+                                <p>No tienes una cuenta</p>
+                                <a href="form.html">Regístrate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

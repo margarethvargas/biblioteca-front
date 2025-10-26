@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/perfil.css">
+</head>
+<body>
+    <div class="container barra-nav">
+        <div class="row align-items-center">
+            <div class="col-6">
+                <button class="logo">
+                    <p class="title-logo">Biblioteca Widen</p>
+                </button>
+            </div>
+            <div class="col-6 d-flex justify-content-end">
+                <ul class="menu d-flex align-items-center">
+                    <li><a href="#">Inicio</a></li>
+                    <li>
+                        <a href="busqueda.html">Busqueda</a>
+                    </li>
+                    <li><a href="reservas.html">Mis Reservas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <button class="icon-profile" id="profileButton">
+                        <img class="icono-profile" src="images/profile_icon.svg" alt="Perfil">
+                    </button>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-4">
+                <aside class=" p-3">
+                    <div class="contenedor-perfil text-center">
+                        <img src="images/profile_icon.svg" alt="Perfil de usuario">
+                        <p class="mt-3">Juan Perez</p>
+                    </div>
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-4">
+                                <p>Universidad:</p>
+                                <p>Código:</p>
+                                <p>Carnet Estudiantil:</p>
+                            </div>
+                            <div class="col-8">
+                                <p>Universidad Nacional Mayor de San Marcos</p>
+                                <p>B001M4510</p>
+                                <p>2023001234</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            <div class="col-md-8">
+                <main>
+                    <div class="row">
+                        <ul class="menu">
+                            <li><a href="perfil.html">Datos Personales</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                            <li><a href="sancion.html">Historial de Multas</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p><strong>Nombres completos:</strong><br> Juan Alberto Perez Ramirez</p>
+                        <p><strong>Sexo:</strong><br> Hombre</p>
+                        <p><strong>Centro Educativo:</strong><br> Universidad Nacional Mayor de San Marcos</p>
+                        <p><strong>Fecha de nacimiento:</strong><br> 12/03/1997</p>
+                    </div>
+                    <div class="section-two">
+                        <h2>Reservas recientes</h2>
+                        <div class="row">
+                            <div class="col image-libro">
+                                <img src="images/book.jpg" alt="">
+                            </div>
+                            <div class="col image-libro">
+                                <img src="images/book.jpg" alt="">
+                            </div>
+                            <div class="col image-libro">
+                                <img src="images/book.jpg" alt="">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col">
+                                <p><strong>Libro:</strong><br>Teoría de circuitos y dispositivos electrónicos</p>
+                                <p><strong>F. Devolucion:</strong><br>12/04/2024</p>
+                            </div>
+                            <div class="col">
+                                <p><strong>Libro:</strong><br>Teoría de circuitos y dispositivos electrónicos</p>
+                                <p><strong>F. Devolucion:</strong><br>15/04/2024</p>
+                            </div>
+                            <div class="col">
+                                <p><strong>Libro:</strong><br>Teoría de circuitos y dispositivos electrónicos</p>
+                                <p><strong>F. Devolucion:</strong><br>15/04/2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
